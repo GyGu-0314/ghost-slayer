@@ -1,0 +1,4 @@
+check,n
+posting_obs duplicate keys,0
+fetch_log duplicate keys,0
+fetch_log unparsed rows,0

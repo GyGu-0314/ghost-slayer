@@ -1,0 +1,81 @@
+board_rule,board,rank,company_key,ats,n_postings,s1_pct,s2_pct,s3_pct,s5_pct,n_signals,gi,tier
+A_any_signals,shame,1,lever:latitudeinc,lever,314,100.0,,,,1,99.8,Ghost Town
+A_any_signals,shame,2,lever:wyetechllc,lever,270,95.9,,,,1,99.3,Ghost Town
+A_any_signals,shame,3,lever:tsmg,lever,4527,93.6,,,91.6,2,99.1,Ghost Town
+A_any_signals,shame,4,lever:omnidesigntech,lever,56,100.0,,,,1,98.1,Ghost Town
+A_any_signals,shame,5,lever:csit,lever,108,94.4,,,,1,97.6,Ghost Town
+A_any_signals,shame,6,lever:purplelandmgmt,lever,62,93.5,,,,1,95.6,Ghost Town
+A_any_signals,shame,7,lever:immiland-canada-inc,lever,78,91.0,,,,1,94.7,Ghost Town
+A_any_signals,shame,8,lever:sfeir,lever,53,92.5,,,,1,93.2,Ghost Town
+A_any_signals,shame,9,lever:p3vetpartners,lever,54,90.7,,,,1,92.3,Ghost Town
+A_any_signals,shame,10,lever:whymonster,lever,75,92.0,,,60.0,2,90.5,Ghost Town
+A_any_signals,shame,11,lever:parnalllaw,lever,138,97.1,,,30.0,2,87.0,Ghost Town
+A_any_signals,shame,12,lever:carolinacenterforaba,lever,54,81.5,,,,1,86.7,Ghost Town
+A_any_signals,shame,13,lever:usasurveyjob,lever,1914,55.9,30.4,,99.5,3,86.6,Ghost Town
+A_any_signals,shame,14,lever:coins,lever,97,78.4,,,,1,86.4,Ghost Town
+A_any_signals,shame,15,lever:insomniacookies,lever,1254,70.9,25.0,,26.9,3,84.3,Ghost Town
+A_any_signals,shame,16,greenhouse:miqdigital,greenhouse,52,84.6,20.0,0.0,,3,81.1,Ghost Town
+A_any_signals,shame,17,lever:tomjames,lever,179,55.9,38.5,,47.4,3,80.9,Ghost Town
+A_any_signals,shame,18,lever:sandboxvr,lever,53,92.5,5.9,,,2,80.1,Ghost Town
+A_any_signals,shame,19,greenhouse:centribusinessconsulting,greenhouse,50,98.0,0.0,0.0,73.3,4,79.0,Ghost Town
+A_any_signals,shame,20,greenhouse:sonypicturesimageworks,greenhouse,50,90.0,,0.0,,2,79.0,Ghost Town
+A_any_signals,good,1,lever:ciandt,lever,307,3.9,0.5,,,2,0.8,Alive
+A_any_signals,good,2,lever:hive,lever,75,0.0,,,0.0,2,3.3,Alive
+A_any_signals,good,3,lever:medcarepediatric,lever,193,0.0,2.4,,,2,3.7,Alive
+A_any_signals,good,4,lever:dnb,lever,149,16.8,0.0,,,2,5.7,Alive
+A_any_signals,good,5,lever:aleph,lever,230,18.3,0.0,,,2,5.9,Alive
+A_any_signals,good,6,lever:despegar,lever,165,17.6,0.0,,,2,6.4,Alive
+A_any_signals,good,7,greenhouse:mozilla,greenhouse,214,7.9,0.0,0.0,,3,6.6,Alive
+A_any_signals,good,8,lever:weekdayworks,lever,117,10.3,1.8,,,2,7.5,Alive
+A_any_signals,good,9,lever:carewest,lever,99,20.2,0.0,,,2,7.9,Alive
+A_any_signals,good,10,greenhouse:gitlab,greenhouse,374,15.8,2.2,0.0,,3,8.0,Alive
+A_any_signals,good,11,lever:veepee,lever,135,21.5,0.0,,,2,8.5,Alive
+A_any_signals,good,12,greenhouse:agibank,greenhouse,256,8.2,3.3,0.0,,3,9.4,Alive
+A_any_signals,good,13,greenhouse:sentinellabs,greenhouse,355,17.5,2.4,0.0,,3,9.5,Alive
+A_any_signals,good,14,greenhouse:cfoinsights,greenhouse,1682,20.3,3.1,0.0,,3,9.6,Alive
+A_any_signals,good,15,greenhouse:thenewyorktimes,greenhouse,216,20.8,0.0,0.0,0.0,4,9.7,Alive
+A_any_signals,good,16,lever:foodstuffs,lever,64,7.8,0.0,,,2,9.8,Alive
+A_any_signals,good,17,greenhouse:robinhood,greenhouse,244,19.7,0.0,0.0,0.0,4,10.2,Alive
+A_any_signals,good,18,greenhouse:zscaler,greenhouse,561,23.0,2.5,0.0,0.0,4,10.3,Alive
+A_any_signals,good,19,greenhouse:grafanalabs,greenhouse,226,17.3,1.0,0.0,,3,10.4,Alive
+A_any_signals,good,20,lever:capital,lever,70,20.0,0.0,,,2,10.4,Alive
+B_min_2_signals,shame,1,lever:tsmg,lever,4527,93.6,,,91.6,2,99.1,Ghost Town
+B_min_2_signals,shame,2,lever:whymonster,lever,75,92.0,,,60.0,2,90.5,Ghost Town
+B_min_2_signals,shame,3,lever:parnalllaw,lever,138,97.1,,,30.0,2,87.0,Ghost Town
+B_min_2_signals,shame,4,lever:usasurveyjob,lever,1914,55.9,30.4,,99.5,3,86.6,Ghost Town
+B_min_2_signals,shame,5,lever:insomniacookies,lever,1254,70.9,25.0,,26.9,3,84.3,Ghost Town
+B_min_2_signals,shame,6,greenhouse:miqdigital,greenhouse,52,84.6,20.0,0.0,,3,81.1,Ghost Town
+B_min_2_signals,shame,7,lever:tomjames,lever,179,55.9,38.5,,47.4,3,80.9,Ghost Town
+B_min_2_signals,shame,8,lever:sandboxvr,lever,53,92.5,5.9,,,2,80.1,Ghost Town
+B_min_2_signals,shame,9,greenhouse:centribusinessconsulting,greenhouse,50,98.0,0.0,0.0,73.3,4,79.0,Ghost Town
+B_min_2_signals,shame,10,greenhouse:sonypicturesimageworks,greenhouse,50,90.0,,0.0,,2,79.0,Ghost Town
+B_min_2_signals,shame,11,greenhouse:talkspacepsychiatry,greenhouse,52,100.0,,0.0,,2,78.7,Ghost Town
+B_min_2_signals,shame,12,greenhouse:cybermediatechnologies,greenhouse,50,84.0,,0.0,,2,78.0,Ghost Town
+B_min_2_signals,shame,13,greenhouse:saxbys,greenhouse,71,87.3,,0.0,100.0,3,77.3,Ghost Town
+B_min_2_signals,shame,14,lever:arsiem,lever,90,55.6,22.2,,,2,76.1,Ghost Town
+B_min_2_signals,shame,15,greenhouse:lasenza,greenhouse,51,76.5,,0.0,,2,75.9,Ghost Town
+B_min_2_signals,shame,16,greenhouse:theknotworldwide,greenhouse,57,61.4,18.2,0.0,,3,75.7,Ghost Town
+B_min_2_signals,shame,17,greenhouse:seisandbox,greenhouse,58,100.0,,0.0,,2,75.6,Ghost Town
+B_min_2_signals,shame,18,greenhouse:amoriabond,greenhouse,68,57.4,44.0,0.0,,3,75.6,Ghost Town
+B_min_2_signals,shame,19,greenhouse:kyocare,greenhouse,59,98.3,,0.0,,2,75.5,Ghost Town
+B_min_2_signals,shame,20,greenhouse:heartpaw,greenhouse,60,63.3,14.3,0.0,,3,75.5,Ghost Town
+B_min_2_signals,good,1,lever:ciandt,lever,307,3.9,0.5,,,2,0.8,Alive
+B_min_2_signals,good,2,lever:hive,lever,75,0.0,,,0.0,2,3.3,Alive
+B_min_2_signals,good,3,lever:medcarepediatric,lever,193,0.0,2.4,,,2,3.7,Alive
+B_min_2_signals,good,4,lever:dnb,lever,149,16.8,0.0,,,2,5.7,Alive
+B_min_2_signals,good,5,lever:aleph,lever,230,18.3,0.0,,,2,5.9,Alive
+B_min_2_signals,good,6,lever:despegar,lever,165,17.6,0.0,,,2,6.4,Alive
+B_min_2_signals,good,7,greenhouse:mozilla,greenhouse,214,7.9,0.0,0.0,,3,6.6,Alive
+B_min_2_signals,good,8,lever:weekdayworks,lever,117,10.3,1.8,,,2,7.5,Alive
+B_min_2_signals,good,9,lever:carewest,lever,99,20.2,0.0,,,2,7.9,Alive
+B_min_2_signals,good,10,greenhouse:gitlab,greenhouse,374,15.8,2.2,0.0,,3,8.0,Alive
+B_min_2_signals,good,11,lever:veepee,lever,135,21.5,0.0,,,2,8.5,Alive
+B_min_2_signals,good,12,greenhouse:agibank,greenhouse,256,8.2,3.3,0.0,,3,9.4,Alive
+B_min_2_signals,good,13,greenhouse:sentinellabs,greenhouse,355,17.5,2.4,0.0,,3,9.5,Alive
+B_min_2_signals,good,14,greenhouse:cfoinsights,greenhouse,1682,20.3,3.1,0.0,,3,9.6,Alive
+B_min_2_signals,good,15,greenhouse:thenewyorktimes,greenhouse,216,20.8,0.0,0.0,0.0,4,9.7,Alive
+B_min_2_signals,good,16,lever:foodstuffs,lever,64,7.8,0.0,,,2,9.8,Alive
+B_min_2_signals,good,17,greenhouse:robinhood,greenhouse,244,19.7,0.0,0.0,0.0,4,10.2,Alive
+B_min_2_signals,good,18,greenhouse:zscaler,greenhouse,561,23.0,2.5,0.0,0.0,4,10.3,Alive
+B_min_2_signals,good,19,greenhouse:grafanalabs,greenhouse,226,17.3,1.0,0.0,,3,10.4,Alive
+B_min_2_signals,good,20,lever:capital,lever,70,20.0,0.0,,,2,10.4,Alive

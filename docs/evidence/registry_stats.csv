@@ -1,0 +1,5 @@
+ats,seed_boards,fetched,http_200,http_404,other_fail,parsed_ok,too_large,zero_jobs,lt_20_jobs,pct_parsed_lt_20,eligible,tracked,jobs_all_parsed,jobs_tracked_known,pct_jobs_tracked,bytes_all,bytes_tracked,snapshot_id,rule
+greenhouse,8333,8333,5063,3270,0,5059,4,671,3645,72.0,1418,1418,147085,126619,86.1,2194537564,1911251693,20261111T0300Z,http_200 and n_jobs>=20 (or too_large); max 3000; seed 42
+lever,4368,4368,1886,2482,0,1883,3,400,1457,77.4,429,429,46921,39582,84.4,765807293,647107731,20261111T0300Z,http_200 and n_jobs>=20 (or too_large); max 3000; seed 42
+ashby,3161,3161,2371,790,0,2370,1,230,1859,78.4,512,512,40729,29297,71.9,620872203,464410142,20261111T0300Z,http_200 and n_jobs>=20 (or too_large); max 3000; seed 42
+total,15862,15862,9320,6542,0,9312,8,1301,6961,74.8,2359,2359,234735,195498,83.3,3581217060,3022769566,20261111T0300Z,http_200 and n_jobs>=20 (or too_large); max 3000; seed 42

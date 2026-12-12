@@ -1,0 +1,4 @@
+ats,rows,distinct_postings,posted_at_pct,title_pct,location_pct,country_pct,region_pct,url_pct,text_pct,pay_struct_pct,pay_regex_pct,evergreen_pct,median_text_len
+ashby,562490,45446,100.0,100.0,100.0,96.12,78.13,100.0,100.0,40.44,17.59,3.01,5013
+greenhouse,2296123,168583,99.96,100.0,100.0,0.0,0.0,100.0,99.99,23.23,26.71,2.97,5145
+lever,808315,60581,100.0,100.0,99.87,88.99,0.0,100.0,98.96,31.44,14.28,1.73,3840

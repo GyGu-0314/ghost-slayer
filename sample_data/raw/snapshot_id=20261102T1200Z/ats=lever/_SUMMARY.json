@@ -1,0 +1,20 @@
+{
+  "snapshot_id": "20261102T1200Z",
+  "ats": "lever",
+  "collector_version": "sample",
+  "registry_source": "sample_data/registry/active_boards.csv",
+  "n_boards": 1,
+  "n_rows_written": 1,
+  "n_boards_ok": 1,
+  "n_jobs_total": 4,
+  "bytes_total": 82447,
+  "gz_bytes_total": 9118,
+  "n_parts": 1,
+  "elapsed_s": 1.0,
+  "breaker_trips": 0,
+  "aborted": false,
+  "status_counts": {
+    "200": 1
+  },
+  "error_counts": {}
+}

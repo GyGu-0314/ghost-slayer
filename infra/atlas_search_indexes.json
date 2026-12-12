@@ -1,0 +1,32 @@
+[
+  {
+    "collection": "companies",
+    "name": "company_name",
+    "definition": {
+      "mappings": {
+        "dynamic": false,
+        "fields": {
+          "name": [
+            {"type": "string", "analyzer": "lucene.standard"},
+            {"type": "autocomplete", "tokenization": "edgeGram", "minGrams": 2, "maxGrams": 15, "foldDiacritics": true}
+          ],
+          "slug": {"type": "string", "analyzer": "lucene.keyword"},
+          "tier": {"type": "token"}
+        }
+      }
+    }
+  },
+  {
+    "collection": "postings",
+    "name": "posting_title",
+    "definition": {
+      "mappings": {
+        "dynamic": false,
+        "fields": {
+          "title": {"type": "string", "analyzer": "lucene.english"},
+          "company_key": {"type": "token"}
+        }
+      }
+    }
+  }
+]

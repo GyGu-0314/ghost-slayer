@@ -1,0 +1,23 @@
+# Job title -> job_family and seniority (plan 6.2). Used by src/ghostbusters/history/features.py.
+# Each value is a case-insensitive Python regex searched in the title. Within a section the FIRST
+# matching key wins, so order matters (e.g. "Sales Engineer" must hit sales before engineering).
+# No match -> job_family "other", seniority "ic".
+# Format kept simple on purpose (flat "key: 'regex'" lines) so a fallback parser can read it without PyYAML.
+# Do not use apostrophes inside the patterns.
+
+job_family:
+  customer: '\b(customer success|customer support|customer experience|customer service|customer care|client services|client success|technical account manager|implementation|onboarding specialist|support (engineer|specialist|agent|representative|associate|analyst))\b'
+  sales: '\b(sales|account executive|account manager|business development|bdr|sdr|ae|pre-?sales|solutions? (engineer|consultant|architect)|revenue operations|rev ?ops|partnerships?|channel manager|deal desk|inside sales)\b'
+  marketing: '\b(marketing|growth|brand|content (strategist|writer|marketing|designer)|communications|public relations|pr manager|seo|social media|demand gen|copywriter|events? (manager|coordinator)|community manager|lifecycle)\b'
+  data_ml: '\b(data scien\w*|machine learning|ml|ai|artificial intelligence|data engineer\w*|data analy\w*|analytics|research scientist|applied scientist|deep learning|nlp|computer vision|statistic\w*|business intelligence|bi|data architect|llm|quantitative)\b'
+  design: '\b(designer|design|ux|ui|user research\w*|creative director|illustrator|art director)\b'
+  product: '\b(product manager|product owner|product lead|product management|head of product|vp,? product|director,? product|product operations|pm)\b'
+  engineering: '\b(engineer\w*|developer|software|sre|devops|architect|programmer|firmware|hardware|qa|quality assurance|test automation|security|infrastructure|platform|mobile|ios|android|front[- ]?end|back[- ]?end|full[- ]?stack|technical program manager|it|systems administrator|network|cto)\b'
+  operations: '\b(operations|logistics|supply chain|warehouse|facilities|program manager|project manager|business operations|strategy|procurement|manufacturing|technician|fulfillment|dispatch)\b'
+  g_and_a: '\b(finance|financial|accounting|accountant|controller|legal|counsel|attorney|paralegal|hr|human resources|people (partner|operations|business partner)|recruit\w*|talent acquisition|payroll|tax|treasury|executive assistant|administrative|office manager|compliance|audit\w*|fp&a|cfo)\b'
+
+seniority:
+  intern_newgrad: '\b(intern|internship|new grad\w*|graduate|entry[- ]level|early career|apprentice\w*|co-?op|university|campus|junior|jr)\b'
+  manager_plus: '\b(director|head of|vp|svp|evp|vice president|chief|president|ceo|cto|cfo|coo|cmo|cpo|general manager|managing director|engineering manager|senior manager|group manager|manager of|people manager)\b|^\s*manager\s*,'
+  staff_plus: '\b(staff|principal|distinguished|fellow)\b'
+  senior: '\b(senior|sr|lead|iii|iv|expert)\b'

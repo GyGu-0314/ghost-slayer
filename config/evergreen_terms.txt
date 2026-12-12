@@ -1,0 +1,22 @@
+# Phrases that suggest an "evergreen" / pipeline posting rather than a specific opening (plan 5.4).
+# One phrase per line, case-insensitive, matched as whole words in title + body. Used for EDA only, not scoring.
+# Bare "pipeline" is left out on purpose: it matches every "data pipeline" engineering post.
+talent pool
+talent community
+talent network
+talent pipeline
+pipeline role
+pipeline position
+pipeline requisition
+evergreen
+always hiring
+always looking for
+future opportunities
+future openings
+future opening
+general application
+general interest
+open application
+expression of interest
+not currently hiring
+no current openings

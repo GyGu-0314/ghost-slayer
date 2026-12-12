@@ -1,0 +1,34 @@
+.env
+*.json.key
+service-account*.json
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+data/raw/*
+data/interim/*
+data/processed/*
+data/personal/*
+!data/**/.gitkeep
+!data/personal/application_log_template.csv
+*.parquet
+spark-warehouse/
+metastore_db/
+data/raw_test/
+*.egg-info/
+build/
+.pytest_cache/
+
+# Course materials (instructor-owned) are not published in the public repo
+docs/requirement/
+data/peek/
+
+# Office / LibreOffice lock files
+.~lock.*
+~$*
+# local sample run output
+sample_run/
+
+# Canvas submission zip and recording
+final_submission.zip
+*.mp4

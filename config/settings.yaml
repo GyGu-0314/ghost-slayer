@@ -1,0 +1,18 @@
+# Non-secret settings. Secrets go in .env (see .env.example).
+gcp:
+  project_id: your-gcp-project
+  region: us-central1
+  bucket: ghostbusters-raw
+collector:
+  snapshot_interval_hours: 6
+  user_agent: "Ghostbusters-ADSP32030 (academic project; contact: your-email)"
+  request_delay_seconds: 1.0
+mongo:
+  database: ghostbusters
+  collections: [companies, postings, events, extractions, scores]
+scoring:
+  min_postings: 20          # below this: "insufficient data"
+  zombie_days: 90
+  resurrection_window_days: 120
+  layoff_window_days: 90
+  tiers: {alive: [0, 33], haunted: [34, 66], ghost_town: [67, 100]}

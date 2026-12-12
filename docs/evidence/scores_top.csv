@@ -1,0 +1,41 @@
+board,rank,company_key,company_name,ats,n_postings,n_open,s1_pct,s1_lo,s1_hi,s2_pct,s3_pct,s5_pct,n_signals,gi,tier
+shame,1,lever:latitudeinc,latitudeinc,lever,314,314,100.0,98.8,100.0,,,,1,99.8,Ghost Town
+shame,2,lever:wyetechllc,wyetechllc,lever,270,270,95.9,92.9,97.7,,,,1,99.3,Ghost Town
+shame,3,lever:tsmg,tsmg,lever,4527,4527,93.6,92.9,94.3,,,91.6,2,99.1,Ghost Town
+shame,4,lever:omnidesigntech,omnidesigntech,lever,56,56,100.0,93.6,100.0,,,,1,98.1,Ghost Town
+shame,5,lever:csit,csit,lever,108,104,94.4,88.4,97.4,,,,1,97.6,Ghost Town
+shame,6,lever:purplelandmgmt,purplelandmgmt,lever,62,59,93.5,84.6,97.5,,,,1,95.6,Ghost Town
+shame,7,lever:immiland-canada-inc,immiland-canada-inc,lever,78,78,91.0,82.6,95.6,,,,1,94.7,Ghost Town
+shame,8,lever:sfeir,sfeir,lever,53,53,92.5,82.1,97.0,,,,1,93.2,Ghost Town
+shame,9,lever:p3vetpartners,p3vetpartners,lever,54,54,90.7,80.1,96.0,,,,1,92.3,Ghost Town
+shame,10,lever:whymonster,whymonster,lever,75,74,92.0,83.6,96.3,,,60.0,2,90.5,Ghost Town
+shame,11,lever:parnalllaw,parnalllaw,lever,138,134,97.1,92.8,98.9,,,30.0,2,87.0,Ghost Town
+shame,12,lever:carolinacenterforaba,carolinacenterforaba,lever,54,51,81.5,69.2,89.6,,,,1,86.7,Ghost Town
+shame,13,lever:usasurveyjob,usasurveyjob,lever,1914,1555,55.9,53.6,58.1,30.4,,99.5,3,86.6,Ghost Town
+shame,14,lever:coins,coins,lever,97,96,78.4,69.2,85.4,,,,1,86.4,Ghost Town
+shame,15,lever:insomniacookies,insomniacookies,lever,1254,1138,70.9,68.3,73.3,25.0,,26.9,3,84.3,Ghost Town
+shame,16,greenhouse:miqdigital,MiQ Digital,greenhouse,52,47,84.6,72.5,92.0,20.0,0.0,,3,81.1,Ghost Town
+shame,17,lever:tomjames,tomjames,lever,179,127,55.9,48.5,62.9,38.5,,47.4,3,80.9,Ghost Town
+shame,18,lever:sandboxvr,sandboxvr,lever,53,36,92.5,82.1,97.0,5.9,,,2,80.1,Ghost Town
+shame,19,greenhouse:centribusinessconsulting,Centri Business Consulting,greenhouse,50,44,98.0,89.5,99.6,0.0,0.0,73.3,4,79.0,Ghost Town
+shame,20,greenhouse:sonypicturesimageworks,Sony Pictures Imageworks,greenhouse,50,46,90.0,78.6,95.7,,0.0,,2,79.0,Ghost Town
+good,1,lever:ciandt,ciandt,lever,307,92,3.9,2.2,6.7,0.5,,,2,0.8,Alive
+good,2,lever:hive,hive,lever,75,75,0.0,0.0,4.9,,,0.0,2,3.3,Alive
+good,3,lever:medcarepediatric,medcarepediatric,lever,193,66,0.0,0.0,2.0,2.4,,,2,3.7,Alive
+good,4,lever:dnb,dnb,lever,149,80,16.8,11.6,23.6,0.0,,,2,5.7,Alive
+good,5,lever:aleph,aleph,lever,230,149,18.3,13.8,23.8,0.0,,,2,5.9,Alive
+good,6,lever:despegar,despegar,lever,165,102,17.6,12.5,24.1,0.0,,,2,6.4,Alive
+good,7,greenhouse:mozilla,Mozilla,greenhouse,214,139,7.9,5.0,12.4,0.0,0.0,,3,6.6,Alive
+good,8,lever:weekdayworks,weekdayworks,lever,117,60,10.3,6.0,17.1,1.8,,,2,7.5,Alive
+good,9,lever:carewest,carewest,lever,99,41,20.2,13.5,29.2,0.0,,,2,7.9,Alive
+good,10,greenhouse:gitlab,GitLab,greenhouse,374,232,15.8,12.4,19.8,2.2,0.0,,3,8.0,Alive
+good,11,lever:veepee,veepee,lever,135,69,21.5,15.4,29.1,0.0,,,2,8.5,Alive
+good,12,greenhouse:agibank,Agibank,greenhouse,256,101,8.2,5.4,12.2,3.3,0.0,,3,9.4,Alive
+good,13,greenhouse:sentinellabs,SentinelOne,greenhouse,355,188,17.5,13.9,21.8,2.4,0.0,,3,9.5,Alive
+good,14,greenhouse:cfoinsights,CFO Insights,greenhouse,1682,564,20.3,18.5,22.3,3.1,0.0,,3,9.6,Alive
+good,15,greenhouse:thenewyorktimes,The New York Times,greenhouse,216,118,20.8,16.0,26.7,0.0,0.0,0.0,4,9.7,Alive
+good,16,lever:foodstuffs,foodstuffs,lever,64,39,7.8,3.4,17.0,0.0,,,2,9.8,Alive
+good,17,greenhouse:robinhood,Robinhood,greenhouse,244,188,19.7,15.2,25.1,0.0,0.0,0.0,4,10.2,Alive
+good,18,greenhouse:zscaler,Zscaler,greenhouse,561,353,23.0,19.7,26.7,2.5,0.0,0.0,4,10.3,Alive
+good,19,greenhouse:grafanalabs,Grafana Labs,greenhouse,226,126,17.3,12.9,22.7,1.0,0.0,,3,10.4,Alive
+good,20,lever:capital,capital,lever,70,31,20.0,12.3,30.8,0.0,,,2,10.4,Alive

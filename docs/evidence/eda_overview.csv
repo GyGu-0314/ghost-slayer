@@ -1,0 +1,2 @@
+snapshots,first_snapshot,last_snapshot,boards,boards_excluded,postings_all,postings,open,closed,closed_unconfirmed,opened_during_window,pct_stale_90,pct_stale_90_open,closed_then_reposted,postings_with_date_reset
+121,2026-11-11 03:00:00,2026-12-11,2359,52,323077,318941,210945,105941,2055,100802,35.3,43.3,14877,3522

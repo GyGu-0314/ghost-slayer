@@ -1,0 +1,101 @@
+city,state_code,country
+New York City,NY,US
+New York,NY,US
+NYC,NY,US
+Manhattan,NY,US
+Brooklyn,NY,US
+San Francisco,CA,US
+SF Bay Area,CA,US
+Bay Area,CA,US
+Silicon Valley,CA,US
+Los Angeles,CA,US
+San Diego,CA,US
+San Jose,CA,US
+Palo Alto,CA,US
+Mountain View,CA,US
+Menlo Park,CA,US
+Sunnyvale,CA,US
+Oakland,CA,US
+Irvine,CA,US
+Santa Monica,CA,US
+Seattle,WA,US
+Bellevue,WA,US
+Redmond,WA,US
+Chicago,IL,US
+Boston,MA,US
+Austin,TX,US
+Dallas,TX,US
+Houston,TX,US
+San Antonio,TX,US
+Denver,CO,US
+Boulder,CO,US
+Atlanta,GA,US
+Miami,FL,US
+Tampa,FL,US
+Orlando,FL,US
+Phoenix,AZ,US
+Scottsdale,AZ,US
+Philadelphia,PA,US
+Pittsburgh,PA,US
+Washington DC,DC,US
+Washington D.C.,DC,US
+Reston,VA,US
+Baltimore,MD,US
+Minneapolis,MN,US
+Detroit,MI,US
+Columbus,OH,US
+Cleveland,OH,US
+Nashville,TN,US
+Charlotte,NC,US
+Raleigh,NC,US
+Salt Lake City,UT,US
+Lehi,UT,US
+Las Vegas,NV,US
+Kansas City,MO,US
+St. Louis,MO,US
+Indianapolis,IN,US
+Jersey City,NJ,US
+Toronto,ON,CA
+Ottawa,ON,CA
+Waterloo,ON,CA
+Mississauga,ON,CA
+Vancouver,BC,CA
+Montreal,QC,CA
+Montréal,QC,CA
+Calgary,AB,CA
+Edmonton,AB,CA
+Tel Aviv,,IL
+Herzliya,,IL
+Haifa,,IL
+Jerusalem,,IL
+Bangalore,,IN
+Bengaluru,,IN
+Mumbai,,IN
+Delhi,,IN
+Hyderabad,,IN
+Pune,,IN
+Chennai,,IN
+Gurgaon,,IN
+Gurugram,,IN
+Noida,,IN
+Berlin,,DE
+Munich,,DE
+Hamburg,,DE
+Frankfurt,,DE
+Bogota,,CO
+Bogotá,,CO
+Medellin,,CO
+Medellín,,CO
+Buenos Aires,,AR
+Lima,,PE
+London,,GB
+Dublin,,IE
+Paris,,FR
+Amsterdam,,NL
+Singapore,,SG
+Sydney,,AU
+Melbourne,,AU
+Tokyo,,JP
+Sao Paulo,,BR
+São Paulo,,BR
+Mexico City,,MX

@@ -1,0 +1,4 @@
+ats,posted_at,location_raw,country,region,job_id,state_code_derived,pay_structured_field,pay_any_source
+ashby,0.0,0.0,3.57,22.67,100.0,52.1,58.51,50.06
+greenhouse,0.02,0.0,100.0,100.0,0.41,45.52,76.59,51.2
+lever,0.0,0.1,7.43,100.0,100.0,54.54,75.84,62.47

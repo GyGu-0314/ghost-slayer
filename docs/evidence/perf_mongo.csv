@@ -1,0 +1,3 @@
+query,plan,nReturned,totalDocsExamined,totalKeysExamined,executionTimeMillis
+postings.find({company_key: 'lever:latitudeinc'}),index postings.company_key,314,314,314,0
+postings.find({company_key: 'lever:latitudeinc'}),forced collection scan,314,297174,0,207

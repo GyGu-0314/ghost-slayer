@@ -1,0 +1,6 @@
+company_key,snapshot_id,snapshot_n_jobs,live_utc,http_status,live_n_jobs,diff_pct,pass
+greenhouse:shinvestmentsllc,20261211T1800Z,76,2026-12-11 20:15,200,76,0.0,True
+ashby:rox-data-corp,20261211T1800Z,41,2026-12-11 20:15,200,41,0.0,True
+greenhouse:hillhousehome,20261211T1800Z,39,2026-12-11 20:15,200,39,0.0,True
+lever:rocketship,20261211T1800Z,120,2026-12-11 20:15,200,118,-1.67,True
+greenhouse:prenuvo,20261211T1800Z,27,2026-12-11 20:15,200,27,0.0,True

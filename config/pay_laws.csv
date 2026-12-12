@@ -1,0 +1,7 @@
+state_code,name,country,pay_law_effective_date,employer_threshold,law,source_url,verified_on
+CO,Colorado,US,2021-01-01,1,Equal Pay for Equal Work Act (SB 19-085; amended SB 23-105),https://cdle.colorado.gov/dlss/labor-laws-by-topic/equal-pay-for-equal-work-act,2026-11-16
+CA,California,US,2023-01-01,15,SB 1162 (Labor Code 432.3),https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB1162,2026-11-16
+WA,Washington,US,2023-01-01,15,Equal Pay and Opportunities Act (RCW 49.58.110; ESSB 5761),https://www.lni.wa.gov/workers-rights/wages/equal-pay-opportunities-act/,2026-11-16
+NY,New York,US,2023-09-17,4,NY Labor Law 194-b (state law; not NYC local law),https://dol.ny.gov/pay-transparency,2026-11-16
+IL,Illinois,US,2025-01-01,15,Equal Pay Act of 2003 as amended by HB 3129 (820 ILCS 112/10),https://labor.illinois.gov/laws-rules/conmed/equal-pay-act-salary-transparency.html,2026-11-16
+ON,Ontario,CA,2026-01-01,25,Employment Standards Act 2000 Part III.1 (Working for Workers Four Act 2024; O. Reg. 476/24),https://www.ontario.ca/document/your-guide-employment-standards-act-0/requirements-related-publicly-advertised-job,2026-11-16

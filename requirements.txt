@@ -1,0 +1,11 @@
+requests
+python-dotenv
+google-cloud-storage
+pyyaml
+pandas
+pyarrow
+duckdb
+pyspark==3.5.*
+pymongo
+streamlit
+pytest

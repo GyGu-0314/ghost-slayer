@@ -1,0 +1,6 @@
+company_key,freeze_n_jobs,http_status,live_n_jobs,diff_pct,pass
+greenhouse:shinvestmentsllc,77,200,76,-1.3,True
+ashby:rox-data-corp,41,200,41,0.0,True
+greenhouse:hillhousehome,39,200,39,0.0,True
+lever:rocketship,119,200,119,0.0,True
+greenhouse:prenuvo,29,200,27,-6.9,False
